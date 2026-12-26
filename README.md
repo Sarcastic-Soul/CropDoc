@@ -2,7 +2,7 @@
 
 An Android app that names a crop disease from a photo of a leaf and suggests a treatment, with no internet needed.
 
-[Download APK](https://github.com/Sarcastic-Soul/CropDoc/releases/latest) · [Demo video (2:18)](https://github.com/Sarcastic-Soul/CropDoc/releases/download/v1.0.0/CropDoc-demo.mp4) · [Devpost](https://devpost.com/software/cropdoc-pcnmez) · [Tech notes](docs/TECHNICAL.md)
+[Download APK](https://github.com/Sarcastic-Soul/CropDoc/releases/latest) · [Demo video](#demo) · [Devpost](https://devpost.com/software/cropdoc-pcnmez) · [Tech notes](docs/TECHNICAL.md)
 
 [![Release](https://img.shields.io/github/v/release/Sarcastic-Soul/CropDoc)](https://github.com/Sarcastic-Soul/CropDoc/releases/latest)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
@@ -11,7 +11,7 @@ An Android app that names a crop disease from a photo of a leaf and suggests a t
 
 ## Demo
 
-[Watch the demo video](https://github.com/Sarcastic-Soul/CropDoc/releases/download/v1.0.0/CropDoc-demo.mp4) (2 minutes 18 seconds).
+https://github.com/user-attachments/assets/a865ae0c-990a-4cdd-8c61-77de0d326a93
 
 ## Why it is interesting
 
